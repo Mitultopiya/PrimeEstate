@@ -1,0 +1,232 @@
+@import "../../responsive.scss";
+
+nav {
+  height: 100px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  z-index: 999999;
+
+  a {
+    transition: all 0.4s ease;
+
+    @include sm {
+      display: none;
+    }
+
+    &:hover {
+      scale: 1.05;
+    }
+  }
+
+  .left {
+    flex: 3;
+    display: flex;
+    align-items: center;
+    gap: 50px;
+    @include md {
+      gap: 40px;
+    }
+    .logo {
+      font-weight: bold;
+      font-size: 20px;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+
+      img {
+        width: 28px;
+      }
+
+      span {
+        @include md {
+          display: none;
+        }
+
+        @include sm {
+          display: initial;
+        }
+      }
+    }
+  }
+  .right {
+    flex: 2;
+    display: flex;
+    align-items: center;
+    justify-content: flex-end;
+    background-color: #fcf5f3;
+    height: 100%;
+
+    // @include md {
+    //   background-color: transparent;
+    // }
+
+    a {
+      padding: 20px;
+      margin: 10px;
+      @include md {
+        padding: 10px;
+      }
+    }
+
+    .user {
+      display: flex;
+      align-items: center;
+      font-weight: bold;
+      justify-content: space-between;
+
+      img {
+        width: 40px;
+        height: 40px;
+        border-radius: 50%;
+        object-fit: cover;
+        margin-right: 15px;
+      }
+
+      span {
+        // @include sm {
+        //   display: none;
+        // }
+        margin-right: 10px;
+      }
+
+      .profile {
+        padding: 12px 20px;
+        background-color: #fece51;
+        cursor: pointer;
+        border: none;
+        position: relative;
+        span {
+          margin: 0;
+        }
+        .notification {
+          position: absolute;
+          top: -8px;
+          right: -8px;
+          background-color: rgb(233, 68, 68);
+          color: white;
+          border-radius: 50%;
+          font-size: 12px;
+          width: 22px;
+          height: 22px;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+        }
+      }
+    }
+
+    .register {
+      background-color: #fece51;
+      padding: 18px;
+
+      @include sm {
+        padding: 12px;
+      }
+    }
+
+    .menuIcon {
+      display: none;
+      z-index: 999;
+
+      img {
+        width: 36px;
+        height: 36px;
+        cursor: pointer;
+      }
+
+      @include sm {
+        display: inline;
+      }
+    }
+
+    .menu {
+      position: absolute;
+      top: 0;
+      right: -50%;
+      background-color: black;
+      color: white;
+      height: 100vh;
+      width: 50%;
+      transition: all 1s ease;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      font-size: 24px;
+
+      &.active {
+        right: 0;
+      }
+
+      @include sm {
+        a {
+          display: initial;
+        }
+      }
+
+      .user {
+        display: flex;
+        flex-direction: column;
+        align-items: center;
+        justify-content: center;
+        font-weight: bold;
+        gap: 10px;
+
+        img {
+          width: 40px;
+          height: 40px;
+          border-radius: 50%;
+          object-fit: cover;
+          margin-right: 0;
+        }
+
+        .profile {
+          padding: 10px 16px;
+          background-color: #fece51;
+          cursor: pointer;
+          border: none;
+          position: relative;
+
+          .notification {
+            position: absolute;
+            top: -8px;
+            right: -8px;
+            background-color: rgb(233, 68, 68);
+            color: white;
+            border-radius: 50%;
+            font-size: 12px;
+            width: 22px;
+            height: 22px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+          }
+        }
+      }
+
+      span {
+        margin: 0;
+      }
+
+      .register {
+        background-color: #fece51;
+        padding: 18px;
+      }
+    }
+    @include md {
+      background-color: transparent;
+    }
+  }
+}
+
+body.dark {
+  nav {
+    .right {
+      background-color: #333;
+      @include sm {
+        background-color: transparent;
+      }
+    }
+  }
+}
