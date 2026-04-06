@@ -13,10 +13,6 @@ A Full-Stack real estate web application built using MERN stack.
 - **Real-time Chat:** Engage in instant messaging with property owners and potential buyers.
 - **Advanced Search:** Utilize powerful search and query functionalities to find the perfect property. 
 
-## DEMO
-
-https://prime-estate-rho.vercel.app/
-
 ## Built With
 
 <div>
@@ -90,11 +86,6 @@ Don't forget to give the project a star! Thanks again!
 3. Commit your Changes (`git commit -m 'Add some AmazingFeature'`)
 4. Push to the Branch (`git push origin feature/AmazingFeature`)
 5. Open a Pull Request
-
-
-## License
-
-Distributed under the MIT License.
 
 
 <p align="right"><a href="#readme-top">back to top</a></p>
